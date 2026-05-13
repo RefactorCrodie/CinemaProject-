@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trey Bennett — CineSearch</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-md fixed-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="index.html">CINE<span>SEARCH</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="history.html">History</a></li>
+          <li class="nav-item"><a class="nav-link active" href="trey.html">Trey Bennett</a></li>
+          <li class="nav-item"><a class="nav-link" href="lingxiao.html">Li Lingxiao</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1>TEAM <span>MEMBER</span></h1>
+      <p>CSE383 Final Project — Miami University</p>
+    </div>
+  </section>
+
+  <div class="container py-4">
+    <div class="team-card">
+
+      <!-- Header -->
+      <div class="team-header">
+        <div class="team-photo">👤</div>
+        <div>
+          <div class="team-name">TREY BENNETT</div>
+          <div class="team-role">Full-Stack Developer · CSE383</div>
+        </div>
+      </div>
+
+      <!-- Body -->
+      <div class="team-body">
+
+        <div class="team-section">
+          <h3>About Me</h3>
+          <p>
+            I'm a Computer Science student at Miami University with a passion for building web applications
+            and solving real-world problems through software. This project gave me hands-on experience
+            integrating external APIs, designing REST endpoints, and building a clean user interface.
+          </p>
+        </div>
+
+        <div class="team-section">
+          <h3>My Contributions</h3>
+          <ul>
+            <li>Designed and implemented the PHP REST API (<code>movie.php</code>, <code>movie.class.php</code>)</li>
+            <li>Integrated TMDB API — search, trailer, and poster fetching</li>
+            <li>Built the movie dashboard page with live search and result rendering</li>
+            <li>Authored the jQuery AJAX layer (<code>main.js</code>) using <code>.done()/.fail()</code> pattern</li>
+            <li>Configured Docker and Apache environment on OpenStack</li>
+            <li>Set up SQLite database schema and search persistence</li>
+          </ul>
+        </div>
+
+        <div class="team-section">
+          <h3>Technical Skills</h3>
+          <div>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">jQuery</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">Bootstrap</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Apache</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Python</span>
+          </div>
+        </div>
+
+        <div class="team-section">
+          <h3>Education</h3>
+          <p><strong>Miami University</strong> — B.S. Computer Science</p>
+          <p style="font-size:0.85rem;margin-top:0.25rem;">
+            Relevant coursework: Web Application Development (CSE383), Data Structures,
+            Algorithms, Database Systems, Computer Networks
+          </p>
+        </div>
+
+        <div class="team-section">
+          <h3>What I Learned</h3>
+          <p>
+            This project reinforced the importance of separation of concerns in web development.
+            Building a layered system — where the browser never directly touches the external API —
+            taught me how real production applications are structured for maintainability and security.
+            The history replay feature was especially satisfying: proving the UI can be fully reconstructed
+            from stored JSON without any external calls.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>CineSearch &mdash; CSE383 Final Project &mdash; <span>Trey Bennett</span> &amp; <span>Li Lingxiao</span></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

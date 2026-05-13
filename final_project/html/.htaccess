@@ -1,0 +1,4 @@
+AuthName "Username and password required"
+AuthUserFile /var/www/password/.htpasswd
+AuthType Basic
+Require valid-user
